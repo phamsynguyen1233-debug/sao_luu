@@ -1,0 +1,8 @@
+﻿*.bak
+*.dwl
+*.dwl2
+*.tmp
+~$*
+Thumbs.db
+FONT/
+PDF/
